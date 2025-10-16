@@ -1,0 +1,142 @@
+header, body, h1, h2, h3, h4 p {
+	font-family: 'Times New Roman', Times, serif;
+}
+
+header{
+ font-size: 19px;
+}
+
+html, body {
+	height: 100%;
+	margin: 0;
+}
+  
+body {
+	display: grid;
+	grid-template-rows: auto 1fr auto;
+	min-height: 100vh;
+	background-color: rgb(109 252 222);
+}
+  
+footer {
+	text-align: center;
+	padding: 1rem;
+}
+
+h1{
+	margin-bottom: 50px;
+	font-size: 55px;
+}
+
+p{
+	font-size: 25px;
+	text-align: justify;
+}
+
+#grid-welcome{
+	display: grid;
+	grid-template-columns:65% 20%;
+	align-items: center;
+	justify-content: space-evenly;
+	margin-bottom: 100px;
+    margin-top: 50px;
+}
+
+#grid-landing{
+	display: grid;
+	grid-template-columns: 20% 45%;
+	align-items: center;
+	justify-content: space-evenly;
+	margin-bottom: 100px;
+}
+
+.img-landing{
+	width: 100%;
+	border-radius: 50%;
+}
+
+#carouselExampleDark{
+	display: grid;
+	justify-content: space-around;
+	margin-bottom: 100px;
+}  
+.carousel-item{
+	height: 394px;
+}
+
+.opacity-carousel{
+	opacity: .4;
+}
+
+.item-card{
+	height: 100%; 
+}
+
+.img-card{
+	height: 366px;
+}
+
+
+#social-media{
+	display: grid;
+	justify-content:center;
+	grid-template-columns: 300px 300px;
+	justify-items: center;
+	margin-bottom: 50px;
+}
+
+#container-contact{
+	display: grid;
+	justify-content:center;
+	grid-template-columns: 300px 300px;
+	justify-items: center;
+	margin-top: 280px;
+}
+
+
+.card-body{
+	background: rgb(121 85 72 / 21%);
+}
+
+.container-section-store{
+	display: grid;
+    grid-template-columns: 300px 300px 300px;
+    align-items: center;
+    justify-content: space-evenly;
+	grid-row-gap: 70px;
+}
+
+@media (max-width: 991px) {
+	#grid-welcome, #grid-landing{
+		grid-template-columns: 85%;
+		margin-bottom: 85px;
+	}
+
+	.img-landing{
+		width: 50%;
+		margin-bottom: 15px;
+	}
+
+	.container-section-store {
+		grid-template-columns: 300px 300px;
+	}
+
+}
+
+@media (max-width:670px) {
+	.container-section-store {
+		grid-template-columns: 360px;
+	}
+}
+
+@media (max-width: 380px) {
+    .container-section-store {
+        grid-template-columns: 300px;
+    }
+}
+
+@media (max-width: 320px) {
+    .container-section-store {
+        grid-template-columns: 250px;
+    }
+}
